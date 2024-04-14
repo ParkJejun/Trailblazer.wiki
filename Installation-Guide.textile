@@ -8,7 +8,11 @@ https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
 * Expo Go (on your device)
 https://expo.dev/go
 
+- Terminal
 git clone https://github.com/ParkJejun/Trailblazer.git
 cd Trailblazer
 yarn install
 yarn expo start
+
+- If a new package has been added (if there's a change in file 'package.json' or 'yarn.lock')
+yarn install
