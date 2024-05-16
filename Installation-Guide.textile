@@ -1,4 +1,4 @@
-* Node.js 20.11.1 LTS
+* Node.js 20 LTS (20.13.1)
 https://nodejs.org/en
 
 * Visual Studio Code + Prettier
@@ -11,8 +11,11 @@ https://expo.dev/go
 - Terminal
 git clone https://github.com/ParkJejun/Trailblazer.git
 cd Trailblazer
-yarn install
-yarn expo start
+npm install
+npx expo start
 
-- If a new package has been added (if there's a change in file 'package.json' or 'yarn.lock')
-yarn install
+- If a new package has been added (if there's a change in file 'package.json' or 'package-lock.json')
+npm install
+
+- To add a new package
+npx expo install package-name
